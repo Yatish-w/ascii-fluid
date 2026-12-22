@@ -1,0 +1,23 @@
+{
+  "name": "ascii-fluid",
+  "version": "0.1.0",
+  "description": "A real-time fluid simulation drawn in text characters. Zero dependencies, one canvas.",
+  "type": "module",
+  "main": "src/ascii-fluid.js",
+  "module": "src/ascii-fluid.js",
+  "exports": {
+    ".": "./src/ascii-fluid.js",
+    "./field": "./src/field.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "bench": "node bench/bench.js"
+  },
+  "keywords": ["ascii", "fluid", "simulation", "canvas", "stable-fluids", "generative-art", "creative-coding", "background"],
+  "author": "Yatish Wutla",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/Yatish-w/ascii-fluid.git" },
+  "homepage": "https://yatish-w.github.io/ascii-fluid/",
+  "engines": { "node": ">=18" }
+}
