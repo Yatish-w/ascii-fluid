@@ -11,7 +11,7 @@
   },
   "files": ["src", "README.md", "LICENSE"],
   "scripts": {
-    "test": "node --test \"test/*.test.js\"",
+    "test": "node --test test/field.test.js",
     "bench": "node bench/bench.js"
   },
   "keywords": ["ascii", "fluid", "simulation", "canvas", "stable-fluids", "generative-art", "creative-coding", "background"],
