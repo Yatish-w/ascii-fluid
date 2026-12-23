@@ -64,7 +64,7 @@
   <div class="top">
     <div class="brand glass">ascii<b>-</b>fluid</div>
     <nav class="links">
-      <a class="glass" href="https://www.npmjs.com/package/ascii-fluid">npm ↗</a>
+      <a class="glass" href="https://github.com/Yatish-w/ascii-fluid#install">install ↗</a>
       <a class="glass gh" href="https://github.com/Yatish-w/ascii-fluid">github ↗</a>
     </nav>
   </div>
@@ -72,7 +72,7 @@
   <div class="hero">
     <h1>Fluid, <em>in text.</em></h1>
     <p>A real-time fluid simulation (Jos Stam's <b>stable fluids</b>) drawn in characters on a single canvas. <b>Zero dependencies</b>, about 5 KB gzipped. Move your cursor to stir it, or click for a burst.</p>
-    <div class="install glass"><span>$</span> npm i ascii-fluid <button id="copy" type="button">copy</button></div>
+    <div class="install glass"><span>$</span> npm i github:Yatish-w/ascii-fluid <button id="copy" type="button">copy</button></div>
   </div>
 
   <div class="panel glass">
@@ -128,7 +128,7 @@
   });
 
   document.getElementById('copy').addEventListener('click', async (e) => {
-    try { await navigator.clipboard.writeText('npm i ascii-fluid'); e.target.textContent = 'copied'; } catch { e.target.textContent = 'select it'; }
+    try { await navigator.clipboard.writeText('npm i github:Yatish-w/ascii-fluid'); e.target.textContent = 'copied'; } catch { e.target.textContent = 'select it'; }
     setTimeout(() => (e.target.textContent = 'copy'), 1400);
   });
 

@@ -1,6 +1,6 @@
 # ascii-fluid
 
-[![test](https://github.com/Yatish-w/ascii-fluid/actions/workflows/test.yml/badge.svg)](https://github.com/Yatish-w/ascii-fluid/actions/workflows/test.yml) [![npm](https://img.shields.io/npm/v/ascii-fluid)](https://www.npmjs.com/package/ascii-fluid) ![license](https://img.shields.io/badge/license-MIT-f2b45a)
+[![test](https://github.com/Yatish-w/ascii-fluid/actions/workflows/test.yml/badge.svg)](https://github.com/Yatish-w/ascii-fluid/actions/workflows/test.yml) [![release](https://img.shields.io/github/v/tag/Yatish-w/ascii-fluid?label=version&color=f2b45a)](https://github.com/Yatish-w/ascii-fluid/tags) ![license](https://img.shields.io/badge/license-MIT-f2b45a)
 
 **A real-time fluid simulation, drawn in text.** Zero dependencies, one `<canvas>`, about 5 KB gzipped.
 
@@ -12,15 +12,17 @@ It runs Jos Stam's *Stable Fluids* on a grid of character cells and draws each c
 
 ## Install
 
+Straight from GitHub with npm (no registry account needed):
+
 ```bash
-npm i ascii-fluid
+npm i github:Yatish-w/ascii-fluid#v0.1.0
 ```
 
-Or skip the install and import it straight from a CDN:
+Or skip the install and import it from the jsDelivr CDN:
 
 ```html
 <script type="module">
-  import { AsciiFluid } from 'https://esm.sh/ascii-fluid';
+  import { AsciiFluid } from 'https://cdn.jsdelivr.net/gh/Yatish-w/ascii-fluid@v0.1.0/src/ascii-fluid.js';
 </script>
 ```
 
